@@ -1,4 +1,4 @@
-# Rendered by .github/workflows/release.yml (0.95.0-rc.3 -> tag, checksums from the
+# Rendered by .github/workflows/release.yml (0.95.0-rc.4 -> tag, checksums from the
 # release's checksums.txt) and pushed to the lichdotdev/homebrew-tap repository
 # twice: Casks/lich.rb, every release, and Casks/lich@beta.rb, every release and
 # pre-release, the cask the beta channel updates through. Edit this template,
@@ -10,8 +10,8 @@
 cask "lich@beta" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.95.0-rc.3"
-  sha256 arm: "3222d6e6598272a984f664a52a72aaaab15180cf2e1dca719ae5d0eb356fd8dd", intel: "56c61f10be5218368b35c35ac3f739bd6c726839dadbaf12b61f24db1fddcaf5"
+  version "0.95.0-rc.4"
+  sha256 arm: "ab91e55c0a33dac85fc63f789208675c0317e387ba03cb73f3f93879414df644", intel: "c375ef61b39274ac8ed5239067c0fb44be1d18be90fbe65ef734ddbbcaa94419"
 
   url "https://github.com/lichdotdev/lich/releases/download/v#{version}/lich-v#{version}-darwin-#{arch}.zip"
   name "lich"
