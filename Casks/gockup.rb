@@ -3,8 +3,8 @@
 cask "gockup" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.6.0"
-  sha256 arm: "303a048a57f7ba4036ea80329fc9b4976e56898b63f3f72ca201462f45b0421c", intel: "debc91f3b1e192224312ce7211aaf996f1fa989004ade3a398cbeb5f870f98e9"
+  version "0.6.1"
+  sha256 arm: "5ef30eec8c0241c1d7c47c031dba119731cb2442c46983ba10b01edba6123ca5", intel: "4e7b41557bea469bc17a45134e7dc437ff397e80f126ab9feddda79e77fed58e"
 
   url "https://github.com/lichdotdev/gockup/releases/download/v#{version}/gockup_darwin_#{arch}.tar.gz"
   name "gockup"
